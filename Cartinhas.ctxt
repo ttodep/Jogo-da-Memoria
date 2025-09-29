@@ -1,0 +1,19 @@
+#BlueJ class context
+comment0.target=Cartinhas
+comment0.text=\r\n\ Cartas\ para\ o\ jogo\ da\ mem\u00F3ria\r\n\ \r\n\ @author\ (Enzo\ Marasca,\ Jo\u00E3o\ Pedro,\ Pedro\ Paulo,\ Vinicius\ Queiros)\ \r\n\ @version\ (10062025)\r\n
+comment1.params=nu\ na
+comment1.target=Cartinhas(int,\ int)
+comment2.params=na
+comment2.target=void\ setNaipe(int)
+comment3.params=nu
+comment3.target=void\ setNumero(int)
+comment4.params=
+comment4.target=int\ getNaipe()
+comment5.params=
+comment5.target=int\ getNumero()
+comment6.params=
+comment6.target=java.lang.String\ getImagem()
+comment7.params=
+comment7.target=void\ setImagem()
+comment7.text=\r\n\ funcao\ que\ define\ a\ imagem\ de\ cada\ carta\r\n\ \r\n
+numComments=8

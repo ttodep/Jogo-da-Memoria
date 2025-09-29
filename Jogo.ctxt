@@ -1,0 +1,21 @@
+#BlueJ class context
+comment0.target=Jogo
+comment0.text=\r\n\ Jogo\ da\ Mem\u00F3ria\r\n\ \r\n\ @author\ (Enzo\ Marasca,\ Jo\u00E3o\ Pedro,\ Pedro\ Paulo,\ Vinicius\ Queiros)\ \r\n\ @version\ (10062025)\r\n
+comment1.params=menu
+comment1.target=void\ start(javafx.stage.Stage)
+comment2.params=botao
+comment2.target=void\ animarBotao(javafx.scene.control.Button)
+comment2.text=\r\n\ //Aplica\ uma\ anima\u00E7\u00E3o\ de\ escala\ ao\ bot\u00E3o\ passado\ como\ par\u00E2metro\r\n\r\n\ @param\ bot\u00E3o\ Button\r\n\ \r\n
+comment3.params=embara
+comment3.target=void\ embaralhar(No[][])
+comment3.text=\r\n\ funcao\ que\ embaralha\ a\ poxicao\ de\ enderecos\ em\ uma\ matriz\r\n\ \r\n\ @param\ embara[][]\ No\ matriz\ que\ deseja\ ser\ embaralhada\r\n\ \r\n
+comment4.params=n
+comment4.target=int\ random(int)
+comment4.text=\r\n\ funcao\ que\ cria\ um\ n\u00FAmero\ aleat\u00F3rio\r\n\ \r\n\ @param\ embara[][]\ No\ matriz\ que\ deseja\ ser\ embaralhada\r\n\ \r\n\ @return\ (int)\ \r\n
+comment5.params=carta\ novaImagem
+comment5.target=void\ animarViradaCarta(javafx.scene.control.Button,\ java.lang.String)
+comment5.text=\r\n\ funcao\ que\ realiza\ a\ anima\u00E7\u00E3o\ de\ virar\ a\ carta\r\n\ \r\n\ @param\ Button\ carta\ e\ String\ novaImagem\ \r\n\ \r\n
+comment6.params=permissao
+comment6.target=void\ interacao(boolean)
+comment6.text=\r\n\ funcao\ que\ permite\ ou\ impede\ a\ intera\u00E7\u00E3o\ do\ mouse\ com\ o\ bot\u00E3o\r\n\ \r\n\ @param\ Boolean\ permissao\r\n\ \r\n
+numComments=7
